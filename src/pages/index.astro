@@ -13,21 +13,21 @@ const REV = "2026-10-01.1";
 const WA_EVENTO = "https://wa.me/390114452294?text=Buongiorno%2C%20vorrei%20prenotare%20la%20valutazione%20baropodometrica%20e%20posturale%20gratuita%20di%20gioved%C3%AC%2019%20novembre.";
 
 const prodotti = [
-  { t: "Busti e Corsetti", d: "Busti ortopedici e corsetteria su misura e prêt-à-porter per la colonna vertebrale.", i: "M12 3c-2 4-2 8 0 12s2 8 0 12M8 7h-2M8 12H5M8 17h-2M16 7h2M16 12h3M16 17h2" },
-  { t: "Tutori e Ortesi", d: "Tutori per ginocchio, caviglia, polso, gomito e spalla. Ortesi su prescrizione.", i: "M7 4h10v6a5 5 0 0 1-10 0V4zM9 14v6M15 14v6M7 20h4M13 20h4" },
-  { t: "Plantari e Calzature", d: "Plantari su misura con esame del passo — consulti in negozio solo su appuntamento — e calzature ortopediche e comfort.", i: "M3 16c4 1 7-1 9-4l3 4h6v3H3v-3z" },
-  { t: "Prodotti per Incontinenza", d: "Assorbenti, pannoloni e ausili per l'incontinenza, con massima discrezione.", i: "M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z" },
-  { t: "Fasce, Guaine e Cinture", d: "Fasce elastiche, guaine contenitive e cinture lombari per ogni esigenza.", i: "M4 9h16v6H4zM4 12h16M8 9v6M16 9v6" },
-  { t: "Elastocompressione", d: "Calze elastiche a compressione graduata, collant e gambaletti terapeutici.", i: "M9 3h6v9l-2 9H8l1-9V3z" },
-  { t: "Elettromedicali", d: "Magnetoterapia, elettrostimolatori, aerosol e apparecchi per la terapia domiciliare.", i: "M13 2L5 13h5l-1 9 8-11h-5l1-9z" },
-  { t: "Estetica, Sport e Benessere", d: "Prodotti per il benessere quotidiano, il recupero sportivo e la cura del corpo.", i: "M12 21c-5-4-8-7-8-11a5 5 0 0 1 8-4 5 5 0 0 1 8 4c0 4-3 7-8 11z" },
-  { t: "Calzature Ortopediche", d: "Scarpe ortopediche e predisposte per plantare, per uomo e donna.", i: "M4 15l4-6 4 3 8 1v4H4v-2z" },
-  { t: "Saturimetri e Misurazione", d: "Pulsossimetri da dito e strumenti per l'automonitoraggio della salute.", i: "M8 4h8v8a4 4 0 0 1-8 0V4zM10 20h4M12 16v4" },
-  { t: "Tape Kinesiologico", d: "Bende elastiche e tape kinesiologico per sportivi e riabilitazione.", i: "M5 5h14v4H5zM5 11h9v4H5zM5 17h6v2H5z" },
-  { t: "Poltrone Relax", d: "Poltrone relax e alzapersona elettriche, anche in pronta consegna.", i: "M6 11V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v4M4 13a2 2 0 0 1 4 0v3h8v-3a2 2 0 0 1 4 0v5H4v-5zM7 21v-3M17 21v-3" },
-  { t: "Letti Elettrici", d: "Letti elettrici degenza e ausili per la camera, anche a noleggio.", i: "M3 18v-6M3 15h18v3M21 18v-4M6 12V9h5v3M3 12h18" },
-  { t: "Colonna Vertebrale e Tronco", d: "Supporti e ausili per cervicale, schiena e postura del tronco.", i: "M12 3v18M12 5c-2 0-3 1-3 2s1 2 3 2 3 1 3 2-1 2-3 2M12 13c-2 0-3 1-3 2s1 2 3 2 3 1 3 2-1 2-3 2" },
-  { t: "Ausili e Noleggio", d: "Carrozzine, deambulatori, stampelle e ausili per il bagno. Vendita e noleggio.", i: "M8 4h3l2 8h5M10 16a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM18 16a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" },
+  { t: "Busti e Corsetti", s: "busti", m: ["Gibaud", "DonJoy", "Medi"], d: "Busti ortopedici e corsetteria su misura e prêt-à-porter per la colonna vertebrale.", i: "M12 3c-2 4-2 8 0 12s2 8 0 12M8 7h-2M8 12H5M8 17h-2M16 7h2M16 12h3M16 17h2" },
+  { t: "Tutori e Ortesi", s: "tutori", m: ["DonJoy", "Bauerfeind", "Thuasne"], d: "Tutori per ginocchio, caviglia, polso, gomito e spalla. Ortesi su prescrizione.", i: "M7 4h10v6a5 5 0 0 1-10 0V4zM9 14v6M15 14v6M7 20h4M13 20h4" },
+  { t: "Plantari e Calzature", s: "plantari", m: ["Dr. Scholl's", "FGP", "Laboratorio proprio"], d: "Plantari su misura con esame del passo — consulti in negozio solo su appuntamento — e calzature ortopediche e comfort.", i: "M3 16c4 1 7-1 9-4l3 4h6v3H3v-3z" },
+  { t: "Prodotti per Incontinenza", s: "incontinenza", m: ["TENA", "Hartmann", "Abena"], d: "Assorbenti, pannoloni e ausili per l'incontinenza, con massima discrezione.", i: "M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z" },
+  { t: "Fasce, Guaine e Cinture", s: "fasce", m: ["Gibaud", "RelaxSan", "Medi"], d: "Fasce elastiche, guaine contenitive e cinture lombari per ogni esigenza.", i: "M4 9h16v6H4zM4 12h16M8 9v6M16 9v6" },
+  { t: "Elastocompressione", s: "elastocompressione", m: ["Medi", "RelaxSan", "Sigvaris"], d: "Calze elastiche a compressione graduata, collant e gambaletti terapeutici.", i: "M9 3h6v9l-2 9H8l1-9V3z" },
+  { t: "Elettromedicali", s: "elettromedicali", m: ["Globus", "I-Tech", "TensCare"], d: "Magnetoterapia, elettrostimolatori, aerosol e apparecchi per la terapia domiciliare.", i: "M13 2L5 13h5l-1 9 8-11h-5l1-9z" },
+  { t: "Estetica, Sport e Benessere", s: "benessere", m: ["Beurer", "HoMedics", "Medisana"], d: "Prodotti per il benessere quotidiano, il recupero sportivo e la cura del corpo.", i: "M12 21c-5-4-8-7-8-11a5 5 0 0 1 8-4 5 5 0 0 1 8 4c0 4-3 7-8 11z" },
+  { t: "Calzature Ortopediche", s: "calzature", m: ["Dr. Scholl's", "Podartis", "Grunland"], d: "Scarpe ortopediche e predisposte per plantare, per uomo e donna.", i: "M4 15l4-6 4 3 8 1v4H4v-2z" },
+  { t: "Saturimetri e Misurazione", s: "saturimetri", m: ["Beurer", "Omron", "Pic Solution"], d: "Pulsossimetri da dito e strumenti per l'automonitoraggio della salute.", i: "M8 4h8v8a4 4 0 0 1-8 0V4zM10 20h4M12 16v4" },
+  { t: "Tape Kinesiologico", s: "tape", m: ["K-Active", "SportTex", "Kinesio"], d: "Bende elastiche e tape kinesiologico per sportivi e riabilitazione.", i: "M5 5h14v4H5zM5 11h9v4H5zM5 17h6v2H5z" },
+  { t: "Poltrone Relax", s: "poltrone", m: ["Spazio Relax", "Goldflex", "Wimed"], d: "Poltrone relax e alzapersona elettriche, anche in pronta consegna.", i: "M6 11V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v4M4 13a2 2 0 0 1 4 0v3h8v-3a2 2 0 0 1 4 0v5H4v-5zM7 21v-3M17 21v-3" },
+  { t: "Letti Elettrici", s: "letti", m: ["Wimed", "Termigea", "Antano"], d: "Letti elettrici degenza e ausili per la camera, anche a noleggio.", i: "M3 18v-6M3 15h18v3M21 18v-4M6 12V9h5v3M3 12h18" },
+  { t: "Colonna Vertebrale e Tronco", s: "colonna", m: ["Gibaud", "Medi", "Thuasne"], d: "Supporti e ausili per cervicale, schiena e postura del tronco.", i: "M12 3v18M12 5c-2 0-3 1-3 2s1 2 3 2 3 1 3 2-1 2-3 2M12 13c-2 0-3 1-3 2s1 2 3 2 3 1 3 2-1 2-3 2" },
+  { t: "Ausili e Noleggio", s: "ausili", m: ["Invacare", "Wimed", "Termigea"], d: "Carrozzine, deambulatori, stampelle e ausili per il bagno. Vendita e noleggio.", i: "M8 4h3l2 8h5M10 16a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM18 16a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" },
 ];
 
 const marquee = ["Pratiche ASL e INAIL", "Busti su misura", "Noleggio ausili", "Plantari", "Elettromedicali", "Consulenza gratuita", "Torino · Via Cherubini 22"];
@@ -167,12 +167,13 @@ const marquee = ["Pratiche ASL e INAIL", "Busti su misura", "Noleggio ausili", "
       </div>
       <div class="prod-grid rv rv-d1">
         {prodotti.map((p, idx) => (
-          <div class="prod-card">
+          <button class="prod-card" type="button" data-i={idx} aria-haspopup="dialog" aria-label={`${p.t}: apri foto e marchi`}>
             <span class="num">{String(idx + 1).padStart(2, '0')}</span>
             <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d={p.i}/></svg>
             <h3>{p.t}</h3>
             <p>{p.d}</p>
-          </div>
+            <span class="prod-more">Foto e marchi <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </button>
         ))}
       </div>
     </div>
@@ -350,4 +351,76 @@ const marquee = ["Pratiche ASL e INAIL", "Busti su misura", "Noleggio ausili", "
   <a class="wa-float" href={WA_HREF} target="_blank" rel="noopener" aria-label="Scrivici su WhatsApp">
     <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.3z"/></svg>
   </a>
+
+  <!-- ===== MODAL PRODOTTO (foto + marchi) ===== -->
+  <div class="pmodal" id="pmodal" role="dialog" aria-modal="true" aria-labelledby="pm-title" hidden>
+    <div class="pmodal-backdrop" data-close></div>
+    <div class="pmodal-box" role="document">
+      <button class="pm-close" type="button" data-close aria-label="Chiudi">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="pm-head">
+        <span class="pm-ico"><svg id="pm-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d=""/></svg></span>
+        <div>
+          <h3 id="pm-title"></h3>
+          <p id="pm-desc"></p>
+        </div>
+      </div>
+      <div class="pm-gallery" id="pm-gallery"></div>
+      <p class="pm-note">Foto a scopo illustrativo — in negozio trovi l'assortimento completo.</p>
+      <div class="pm-brands">
+        <span class="pm-brands-label">Marchi trattati in negozio</span>
+        <div class="pm-chips" id="pm-chips"></div>
+      </div>
+      <div class="pm-cta">
+        <a class="btn btn-wa" id="pm-wa" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.3z"/></svg>
+          Chiedi su WhatsApp
+        </a>
+        <a class="btn btn-ghost" id="pm-form" href="#contatti" data-close>Richiedi informazioni</a>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline define:vars={{ prodData: prodotti.map(p => ({ t: p.t, d: p.d, i: p.i, s: p.s, m: p.m })) }}>
+    (function () {
+      var modal = document.getElementById('pmodal');
+      if (!modal) return;
+      var lastFocus = null;
+
+      function open(i) {
+        var p = prodData[i];
+        if (!p) return;
+        document.querySelector('#pm-icon path').setAttribute('d', p.i);
+        document.getElementById('pm-title').textContent = p.t;
+        document.getElementById('pm-desc').textContent = p.d;
+        document.getElementById('pm-gallery').innerHTML = [1, 2, 3].map(function (n) {
+          return '<img src="/prodotti/' + p.s + '-' + n + '.jpg" alt="' + p.t + ' — foto ' + n + '" loading="lazy" />';
+        }).join('');
+        document.getElementById('pm-chips').innerHTML = p.m.map(function (b) {
+          return '<span class="pm-chip">' + b + '</span>';
+        }).join('');
+        document.getElementById('pm-wa').href = 'https://wa.me/390114452294?text=' + encodeURIComponent('Buongiorno, vorrei informazioni su: ' + p.t + '.');
+        modal.hidden = false;
+        document.body.style.overflow = 'hidden';
+        lastFocus = document.activeElement;
+        modal.querySelector('.pm-close').focus();
+      }
+      function close() {
+        modal.hidden = true;
+        document.body.style.overflow = '';
+        if (lastFocus) lastFocus.focus();
+      }
+
+      document.querySelectorAll('.prod-card').forEach(function (card) {
+        card.addEventListener('click', function () { open(Number(card.dataset.i)); });
+      });
+      modal.addEventListener('click', function (e) {
+        if (e.target.closest('[data-close]')) close();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !modal.hidden) close();
+      });
+    })();
+  </script>
 </Base>
